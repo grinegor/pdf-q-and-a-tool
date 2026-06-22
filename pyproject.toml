@@ -1,0 +1,26 @@
+[project]
+name = "fluxdocs-pdf-qa-tool"
+version = "0.1.0"
+description = "FluxDocs PDF ingestion, retrieval, and grounded Q&A tool for support teams."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "httpx>=0.27.0",
+  "openai>=1.59.0",
+  "pdfplumber>=0.11.4",
+  "pypdf>=5.1.0",
+  "python-dotenv>=1.0.1",
+  "python-multipart>=0.0.9",
+  "reportlab>=4.2.5",
+  "uvicorn[standard]>=0.30.6",
+  "pytest>=8.3.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
+exclude = ["frontend*", "sample_data*", "tests*", "scripts*"]

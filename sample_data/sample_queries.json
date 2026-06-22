@@ -1,0 +1,39 @@
+[
+  {
+    "id": "pto_notice",
+    "question": "How much notice is required before taking paid time off?",
+    "expected_chunks": ["employee-handbook-2026-p004-c001"],
+    "expected_answer_contains": ["14 calendar days", "manager approval"]
+  },
+  {
+    "id": "support_retention",
+    "question": "How long are customer support tickets retained?",
+    "expected_chunks": ["support-retention-policy-p002-c001"],
+    "expected_answer_contains": ["24 months", "30 days"]
+  },
+  {
+    "id": "invoice_payment",
+    "question": "When is invoice INV-042 due and how should it be paid?",
+    "expected_chunks": ["vendor-invoice-042-p001-c001"],
+    "expected_answer_contains": ["July 15, 2026", "ACH", "8842", "USD 1,250.00"]
+  },
+  {
+    "id": "refund_window",
+    "question": "Can a customer cancel for a full refund after activation?",
+    "expected_chunks": ["service-agreement-2026-p007-c001"],
+    "expected_answer_contains": ["30 days", "full refund", "non-refundable"]
+  },
+  {
+    "id": "pdf_export_negation",
+    "question": "Was PDF export approved for the beta launch?",
+    "expected_chunks": ["roadmap-notes-p001-c001"],
+    "expected_answer_contains": ["did not approve", "beta launch"]
+  },
+  {
+    "id": "unsupported_soc2_auditor",
+    "question": "Which firm performed the SOC 2 audit?",
+    "expected_chunks": [],
+    "expected_answer_contains": [],
+    "expected_no_answer": true
+  }
+]
